@@ -12,17 +12,17 @@
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Minification is the process of minimizing code and markup in your web pages and script files. It's one of the main methods used to reduce load times and bandwidth usage on websites.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
-Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+ Bootstrap includes the basics for responsive web development, so developers only need to insert the code into a pre-defined grid system. The Bootstrap framework is built on Hypertext Markup Language (HTML), cascading style sheets (CSS) and JavaScript. Web developers using Bootstrap can build websites much faster without spending time worrying about basic commands and functions.
 
-[INSERT ANSWER HERE]
+The bootstrap column system is based on 12 columns. 
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+You can use ASP.NET webforms. ASP.NET Web Forms is a web application framework and one of several programming models supported by the Microsoft ASP.NET technology. Web Forms applications can be written in any programming language which supports the Common Language Runtime, such as C# or Visual Basic.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -32,7 +32,8 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+Java If-else Statement:
+The if-else statement helps you to run a specific block of a program if the condition is true or else, it will check other conditions. It is used to control the flow or to determine the rules in a program.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 

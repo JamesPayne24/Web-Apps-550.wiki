@@ -1,14 +1,15 @@
 # CO550 LogBook 1 (20%)
 
 ## Question 1 (12 marks) – Explain Git
-1. What is it?
-2. What is commit, push and pull
-3. What is clone
-4. What is branching
-5. What is a pull request
-6. What is an Issue
+1. What is it? Git is a distributed version control system: tracking changes in any set of files, usually used for coordinating work among programmers collaboratively developing source code during software development.
+2. What is commit, push and pull?
+3. What is clone? git clone is primarily used to point to an existing repo and make a clone or copy of that repo at in a new directory, at another location. 
+4. What is branching? In Git, branches are a part of your everyday development process. Git branches are effectively a pointer to a snapshot of your changes. 
+5. What is a pull request? Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub.
+6. What is an Issue? Issues let you track your work on GitHub, where development happens. When you mention an issue in another issue or pull request, the issue's timeline reflects the cross-reference so that you can keep track of related work. To indicate that work is in progress, you can link an issue to a pull request.
 
-[INSERT ANSWER HERE]
+
+
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
@@ -42,4 +43,3 @@ The if-else statement helps you to run a specific block of a program if the cond
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
